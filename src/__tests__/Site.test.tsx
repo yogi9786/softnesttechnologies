@@ -35,6 +35,9 @@ describe('The Softnest Technologies Website & Contact Form', () => {
         </MemoryRouter>,
       );
       expect(document.title).toBe(route.title);
+      expect(document.querySelector('link[rel="canonical"]')?.getAttribute('href')).toBe(
+        `${COMPANY.siteUrl}${route.path}`,
+      );
       expect(screen.getByRole('heading', { level: 1, name: route.heading })).toBeInTheDocument();
       cleanup();
     }

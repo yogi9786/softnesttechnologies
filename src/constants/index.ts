@@ -1,5 +1,6 @@
 export const COMPANY = {
   name: 'The Softnest Technologies',
+  siteUrl: 'https://thesoftnesttechnologies.com',
   email: 'thesoftnesttechnologies@gmail.com',
   formspreeEndpoint: 'https://formspree.io/f/mqpqwvzo',
   /**

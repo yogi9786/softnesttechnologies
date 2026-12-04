@@ -7,6 +7,7 @@ export default function NotFound() {
   usePageMeta({
     title: 'Page Not Found | The Softnest Technologies',
     description: 'The requested page could not be found on The Softnest Technologies website.',
+    noindex: true,
   });
 
   return (
