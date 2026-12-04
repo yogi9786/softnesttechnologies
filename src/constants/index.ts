@@ -8,15 +8,15 @@ export const COMPANY = {
    * (for example: "https://calendly.com/your-handle/30min") to activate
    * the live Calendly popup & inline scheduler automatically.
    */
-  calendlyUrl: '',
+  calendlyUrl: 'https://calendly.com/thesoftnesttechnologies/30min',
 } as const;
 
 export const NAV_LINKS = [
   { label: 'Home', path: '/' },
-  { label: 'Our Services', path: '/services' },
-  { label: 'About Us', path: '/about' },
+  { label: 'Services', path: '/services' },
+  { label: 'Process', path: '/process' },
   { label: 'Industries', path: '/industries' },
-  { label: 'Our Process', path: '/process' },
+  { label: 'About Us', path: '/about' },
   { label: 'Contact Us', path: '/contact' },
 ] as const;
 
@@ -36,11 +36,11 @@ export const SERVICES = [
     icon: 'Monitor',
   },
   {
-    id: 'linkedin-prospecting',
-    title: 'LinkedIn Prospecting',
+    id: 'demand-generation',
+    title: 'Demand Generation Service',
     description:
-      'Strategic LinkedIn outreach to build relationships with qualified prospects in your target market.',
-    icon: 'UserPlus',
+      'Full-funnel demand generation programs designed to create awareness, capture buyer intent, and build a steady B2B sales pipeline.',
+    icon: 'TrendingUp',
   },
   {
     id: 'appointment-setting',

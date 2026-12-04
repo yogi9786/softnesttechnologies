@@ -1,4 +1,4 @@
-import { Check, Calendar, Code2, ShieldCheck, Users } from 'lucide-react';
+import { Check, Calendar, Code2, ShieldCheck, TrendingUp } from 'lucide-react';
 
 interface ServiceVisualProps {
   serviceId: string;
@@ -100,22 +100,22 @@ export default function ServiceVisual({ serviceId, compact = false }: ServiceVis
         </div>
       );
 
-    case 'linkedin-prospecting':
+    case 'demand-generation':
       return (
         <div className={stageClass} aria-hidden="true">
           <div className="space-y-2 sm:space-y-2.5">
             <div className="flex items-center justify-between gap-1">
               {[
-                { label: 'Profile', delay: '0s', iconColor: 'text-primary' },
-                { label: 'Connect', delay: '1.5s', iconColor: 'text-primary' },
-                { label: 'Engage', delay: '3.0s', iconColor: 'text-accent' },
+                { label: 'Awareness', delay: '0s', iconColor: 'text-primary' },
+                { label: 'Intent', delay: '1.5s', iconColor: 'text-primary' },
+                { label: 'Pipeline', delay: '3.0s', iconColor: 'text-accent' },
               ].map((node, idx) => (
                 <div key={node.label} className="flex min-w-0 flex-1 items-center gap-1">
                   <div
                     style={{ animationDelay: node.delay }}
                     className="svc-node-step min-w-0 flex-1 border border-border-light bg-white px-0.5 py-2 text-center sm:px-1.5 sm:py-2.5"
                   >
-                    <Users className={`mx-auto h-3 w-3 sm:h-3.5 sm:w-3.5 ${node.iconColor}`} />
+                    <TrendingUp className={`mx-auto h-3 w-3 sm:h-3.5 sm:w-3.5 ${node.iconColor}`} />
                     <p className="mt-1 truncate text-[8px] font-semibold text-dark sm:text-[10px]">
                       {node.label}
                     </p>
@@ -127,7 +127,7 @@ export default function ServiceVisual({ serviceId, compact = false }: ServiceVis
 
             <div className="svc-row-green flex items-center justify-between gap-1 border border-border-light bg-white px-2 py-1.5 sm:px-3 sm:py-2">
               <span className="truncate text-[9px] font-medium text-dark sm:text-[11px]">
-                Direct Decision-Maker Outreach
+                Full-Funnel B2B Demand
               </span>
               <span className="svc-check-pulse h-2 w-2 shrink-0 rounded-full bg-accent" />
             </div>

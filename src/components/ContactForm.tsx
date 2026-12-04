@@ -28,7 +28,7 @@ const initialFormData: FormData = {
 const serviceOptions = [
   'B2B Lead Generation',
   'IT & SaaS Lead Generation',
-  'LinkedIn Prospecting',
+  'Demand Generation Service',
   'Appointment Setting',
   'Data Research',
   'Web Development',

@@ -69,7 +69,7 @@ export default function EnterpriseCTA({
                 className="w-full sm:w-auto"
               >
                 <Calendar className="h-4 w-4 text-blue-400" />
-                Schedule a Meeting
+                Partner with Us
               </Button>
             )}
           </div>

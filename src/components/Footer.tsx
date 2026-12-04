@@ -12,11 +12,13 @@ export default function Footer() {
         <div className="flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
           <div className="flex flex-col gap-2">
             <Link to="/" className="inline-flex w-fit items-center gap-2.5 focus:outline-none">
-              <img
-                src="/logo-dark.png"
-                alt={COMPANY.name}
-                className="h-10 w-10 shrink-0 rounded-full object-contain ring-1 ring-white/20"
-              />
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white/95 p-1 shadow-xs ring-1 ring-white/20">
+                <img
+                  src="/logo-dark.png"
+                  alt={COMPANY.name}
+                  className="h-full w-full object-contain"
+                />
+              </div>
               <div className="leading-tight" aria-hidden="true">
                 <span className="block text-sm font-bold tracking-tight text-white">
                   The Softnest

@@ -21,10 +21,10 @@ describe('The Softnest Technologies Website & Contact Form', () => {
   it('renders all six primary routes and updates document title', () => {
     const routes = [
       { path: '/', title: 'The Softnest Technologies – B2B Lead Generation & Technology Services', heading: /Accelerate Your Growth/i },
-      { path: '/services', title: 'Our Services | The Softnest Technologies', heading: /Lead Generation Solutions/i },
+      { path: '/services', title: 'Services | The Softnest Technologies', heading: /Lead Generation Solutions/i },
       { path: '/about', title: 'About Us | The Softnest Technologies', heading: /Building Growth Through Quality Leads/i },
       { path: '/industries', title: 'Industries We Serve | The Softnest Technologies', heading: /Industries We Serve/i },
-      { path: '/process', title: 'Our Process | The Softnest Technologies', heading: /How We Deliver Results/i },
+      { path: '/process', title: 'Process | The Softnest Technologies', heading: /How We Deliver Results/i },
       { path: '/contact', title: 'Contact Us | The Softnest Technologies', heading: /Let's Start a Conversation/i },
     ];
 
@@ -40,17 +40,19 @@ describe('The Softnest Technologies Website & Contact Form', () => {
     }
   });
 
-  it('includes Home contact form after Built for Results, Web Development service, and inquiry-only channels', () => {
+  it('includes Home contact form after Built for Results, Demand Generation & Web Development services, and inquiry-only channels', () => {
     render(
       <MemoryRouter initialEntries={['/']}>
         <App />
       </MemoryRouter>,
     );
 
-    expect(screen.getByText(/Platforms We Use To Generate Leads/i)).toBeInTheDocument();
+    expect(screen.queryByText(/Platforms We Use To Generate Leads/i)).not.toBeInTheDocument();
     expect(screen.getByRole('heading', { name: /Built for Results/i })).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: /Request Qualified B2B Leads/i })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: /Demand Generation Service/i })).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: /Web Development/i })).toBeInTheDocument();
+    expect(screen.queryByRole('heading', { name: /LinkedIn Prospecting/i })).not.toBeInTheDocument();
     expect(screen.queryByRole('heading', { name: /Email Marketing/i })).not.toBeInTheDocument();
 
     const mailLinks = screen.getAllByRole('link', { name: new RegExp(COMPANY.email, 'i') });
@@ -61,7 +63,7 @@ describe('The Softnest Technologies Website & Contact Form', () => {
     expect(allLinks.some((link) => link.getAttribute('href')?.includes('wa.me'))).toBe(false);
   });
 
-  it('toggles mobile navigation drawer and opens Calendly scheduling dialog', async () => {
+  it('toggles mobile navigation drawer and opens Partner with Us calendar dialog', async () => {
     const user = userEvent.setup();
     render(
       <MemoryRouter initialEntries={['/']}>
@@ -73,8 +75,8 @@ describe('The Softnest Technologies Website & Contact Form', () => {
     await user.click(toggleButton);
     expect(screen.getByRole('navigation', { name: /Mobile navigation/i })).toBeInTheDocument();
 
-    const scheduleButtons = screen.getAllByRole('button', { name: /Schedule a Meeting/i });
-    await user.click(scheduleButtons[0]);
+    const partnerButtons = screen.getAllByRole('button', { name: /Partner with Us/i });
+    await user.click(partnerButtons[0]);
     expect(screen.getByRole('dialog')).toBeInTheDocument();
     expect(screen.getByText(/Book a Discovery Consultation/i)).toBeInTheDocument();
 

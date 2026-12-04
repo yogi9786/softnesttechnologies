@@ -72,7 +72,7 @@ function StepCard({
 
 export default function Process() {
   usePageMeta({
-    title: 'Our Process | The Softnest Technologies',
+    title: 'Process | The Softnest Technologies',
     description:
       'Discover our structured five-step B2B lead generation process: Understand Requirements, Identify Target Audience, Research Prospects, Verify Information, and Deliver Qualified Leads.',
   });
@@ -80,7 +80,7 @@ export default function Process() {
   return (
     <>
       <PageHeader
-        badge="Our Process"
+        badge="Process"
         titlePrefix="How We"
         titleHighlight="Deliver Results"
         description="A structured, transparent five-step process designed to deliver qualified leads efficiently and consistently."

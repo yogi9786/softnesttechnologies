@@ -27,23 +27,57 @@ const approaches = [
   {
     number: '01',
     title: 'Research-Driven',
-    description: 'Every campaign starts with deep market research and data analysis.',
+    description:
+      'Every campaign begins with deep market analysis, technographic research, and ideal customer mapping before outreach starts.',
     icon: Lightbulb,
     tag: 'Market Signals',
   },
   {
     number: '02',
     title: 'Precision Targeting',
-    description: 'We focus on reaching the right people at the right companies.',
+    description:
+      'We focus strictly on verified decision-makers, buying committees, and high-fit B2B accounts aligned with your deal profile.',
     icon: Target,
     tag: 'Account Fit',
   },
   {
     number: '03',
     title: 'Collaborative Partnership',
-    description: 'We work as an extension of your team, aligned with your goals.',
+    description:
+      'We operate as an extension of your revenue and engineering teams with transparent reporting and iterative campaign optimization.',
     icon: Handshake,
     tag: 'Aligned Sync',
+  },
+];
+
+const capabilities = [
+  {
+    number: '01',
+    title: 'Demand Generation & Outreach',
+    description:
+      'Structured multi-channel demand programs engineered to educate buyers, spark qualified conversations, and sustain pipeline momentum.',
+    tag: 'Full-Funnel',
+  },
+  {
+    number: '02',
+    title: 'Verified Contact Intelligence',
+    description:
+      'Multi-step email validation, company enrichment, and role-level verification so your sales team works with clean, actionable records.',
+    tag: 'Data QA',
+  },
+  {
+    number: '03',
+    title: 'IT & SaaS Market Depth',
+    description:
+      'Specialized experience reaching CTOs, CIOs, VPs of Engineering, and technology buyers across enterprise and growth-stage organizations.',
+    tag: 'Tech Focus',
+  },
+  {
+    number: '04',
+    title: 'Custom Web Development',
+    description:
+      'Modern, responsive websites and web applications engineered for performance, clarity, and B2B lead conversion.',
+    tag: 'Web Solutions',
   },
 ];
 
@@ -51,7 +85,7 @@ export default function About() {
   usePageMeta({
     title: 'About Us | The Softnest Technologies',
     description:
-      'Learn about The Softnest Technologies — our mission, vision, values, and research-driven B2B lead generation approach.',
+      'Learn about The Softnest Technologies — our mission, vision, values, B2B demand generation, verified lead intelligence, and web development capabilities.',
   });
 
   return (
@@ -60,7 +94,7 @@ export default function About() {
         badge="About Us"
         titlePrefix="Building Growth Through"
         titleHighlight="Quality Leads"
-        description="We are a specialized B2B lead generation and technology services company committed to helping businesses grow with verified, qualified leads."
+        description="We are a specialized B2B lead generation and technology services company committed to helping businesses grow with verified leads, demand generation, and modern web solutions."
       />
 
       {/* Company Overview — Crisp White */}
@@ -77,12 +111,18 @@ export default function About() {
             <p className="mt-4 text-base leading-relaxed text-text-secondary">
               The Softnest Technologies was founded with a clear mission: to help B2B
               companies build predictable, scalable sales pipelines. We combine deep
-              market research with strategic outreach to deliver leads that convert into
-              real business.
+              market research with strategic demand generation to deliver verified leads
+              that turn into qualified sales conversations.
             </p>
             <p className="mt-4 text-base leading-relaxed text-text-secondary">
-              Our team specializes in IT and SaaS industries, bringing domain expertise
-              and a results-first approach to every engagement.
+              Our team specializes in serving IT services, SaaS platforms, software
+              development firms, and high-growth B2B agencies — bringing domain
+              expertise and a results-first approach to every engagement.
+            </p>
+            <p className="mt-4 text-base leading-relaxed text-text-secondary">
+              Beyond outbound pipeline creation and appointment setting, we also build
+              responsive, conversion-ready websites through our web development practice
+              so your digital presence supports every prospect interaction.
             </p>
           </div>
           <div className="grid grid-cols-2 gap-4">
@@ -236,6 +276,52 @@ export default function About() {
                   {value.description}
                 </p>
               </div>
+            );
+          })}
+        </div>
+      </Section>
+
+      {/* Core Capabilities — Cool Slate (#F3F6FB) */}
+      <Section bg="slate" className="border-b border-border-light">
+        <SectionHeading
+          label="What We Deliver"
+          title="End-to-End B2B Growth Capabilities"
+          description="From identifying high-fit decision-makers to building fast web experiences, every pillar is built for measurable conversion."
+          tone="slate"
+        />
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {capabilities.map((cap, idx) => {
+            const isAccent = idx % 2 === 1;
+
+            return (
+              <Card
+                key={cap.title}
+                className={`flex h-full flex-col border-border-dark/70 border-t-2 ${
+                  isAccent
+                    ? 'border-t-accent shadow-[4px_4px_0px_#16A36A]'
+                    : 'border-t-primary shadow-[4px_4px_0px_#155EEF]'
+                }`}
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <span
+                    className={`inline-flex items-center gap-1.5 rounded-xs border px-2 py-0.5 text-[11px] font-bold tracking-wider ${
+                      isAccent
+                        ? 'border-accent/30 bg-accent-light text-accent-dark'
+                        : 'border-primary/25 bg-primary-light/60 text-primary-dark'
+                    }`}
+                  >
+                    <span
+                      className={`h-1.5 w-1.5 rounded-full ${isAccent ? 'bg-accent' : 'bg-primary'}`}
+                    />
+                    {cap.number}
+                  </span>
+                  <span className="text-[11px] font-semibold text-text-secondary">{cap.tag}</span>
+                </div>
+                <h3 className="mt-4 text-base font-bold text-dark">{cap.title}</h3>
+                <p className="mt-2 flex-1 text-sm leading-relaxed text-text-secondary">
+                  {cap.description}
+                </p>
+              </Card>
             );
           })}
         </div>

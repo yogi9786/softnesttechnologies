@@ -3,7 +3,7 @@ import {
   Target,
   Monitor,
   Code,
-  UserPlus,
+  TrendingUp,
   CalendarCheck,
   Database,
   ArrowRight,
@@ -22,7 +22,7 @@ const iconMap: Record<string, typeof Target> = {
   Target,
   Monitor,
   Code,
-  UserPlus,
+  TrendingUp,
   CalendarCheck,
   Database,
 };
@@ -40,11 +40,11 @@ const serviceDetails: Record<string, string[]> = {
     'Product-market fit analysis',
     'Pipeline acceleration',
   ],
-  'linkedin-prospecting': [
-    'Profile optimization',
-    'Connection request campaigns',
-    'InMail outreach sequences',
-    'Engagement and follow-up',
+  'demand-generation': [
+    'Full-funnel B2B demand strategy',
+    'Targeted multi-channel campaigns',
+    'Buyer intent & account engagement',
+    'Lead nurturing and pipeline acceleration',
   ],
   'appointment-setting': [
     'Outbound calling campaigns',
@@ -68,15 +68,15 @@ const serviceDetails: Record<string, string[]> = {
 
 export default function Services() {
   usePageMeta({
-    title: 'Our Services | The Softnest Technologies',
+    title: 'Services | The Softnest Technologies',
     description:
-      'Explore B2B Lead Generation, IT & SaaS Lead Generation, LinkedIn Prospecting, Appointment Setting, Data Research, and Web Development services.',
+      'Explore B2B Lead Generation, IT & SaaS Lead Generation, Demand Generation Service, Appointment Setting, Data Research, and Web Development services.',
   });
 
   return (
     <>
       <PageHeader
-        badge="Our Services"
+        badge="Services"
         titlePrefix="Lead Generation"
         titleHighlight="Solutions"
         description="Comprehensive B2B lead generation services designed to connect you with decision-makers and accelerate your sales pipeline."

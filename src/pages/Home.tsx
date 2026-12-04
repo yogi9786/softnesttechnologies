@@ -8,7 +8,7 @@ import {
   Code,
   CalendarCheck,
   Database,
-  UserPlus,
+  TrendingUp,
   CheckCircle2,
   Calendar,
   Zap,
@@ -21,7 +21,6 @@ import Button from '../components/ui/Button';
 import Card from '../components/ui/Card';
 import IconBox from '../components/ui/IconBox';
 import ConnectBar from '../components/ConnectBar';
-import PlatformMarquee from '../components/PlatformMarquee';
 import ServiceVisual from '../components/ServiceVisual';
 import ContactForm from '../components/ContactForm';
 import { useCalendly } from '../context/CalendlyContext';
@@ -32,7 +31,7 @@ const iconMap: Record<string, typeof Target> = {
   Target,
   Monitor,
   Code,
-  UserPlus,
+  TrendingUp,
   CalendarCheck,
   Database,
 };
@@ -104,7 +103,7 @@ export default function Home() {
   usePageMeta({
     title: 'The Softnest Technologies – B2B Lead Generation & Technology Services',
     description:
-      'Accelerate your B2B growth with verified leads, IT & SaaS lead generation, LinkedIn prospecting, appointment setting, data research, and web development.',
+      'Accelerate your B2B growth with verified leads, IT & SaaS lead generation, demand generation, appointment setting, data research, and web development.',
   });
 
   const scrollToHomeContact = () => {
@@ -176,7 +175,7 @@ export default function Home() {
                   className="w-full sm:w-auto"
                 >
                   <Calendar className="h-4 w-4 text-blue-400" />
-                  Schedule a Meeting
+                  Partner with Us
                 </Button>
               </div>
 
@@ -223,7 +222,7 @@ export default function Home() {
                       {
                         step: '02',
                         title: 'Multi-Channel Outreach',
-                        detail: 'Targeted email campaigns & strategic LinkedIn prospecting',
+                        detail: 'Targeted demand generation & multi-channel B2B outreach',
                       },
                       {
                         step: '03',
@@ -266,7 +265,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 2. Who We Are — Minimal Content with Architectural Frame & Repeating Platform Marquee */}
+      {/* 2. Who We Are — Minimal Content with Architectural Frame */}
       <Section bg="white" className="border-b border-border-light">
         <div className="relative mx-auto max-w-4xl rounded-[3px] border border-border-dark bg-white px-5 py-8 text-center shadow-[6px_6px_0px_#EBF1FF] sm:px-10 sm:py-10">
           <div
@@ -290,15 +289,12 @@ export default function Home() {
             deliver verified, qualified leads that convert into real business opportunities.
           </p>
         </div>
-
-        {/* Continuous Horizontal Platform Scroller */}
-        <PlatformMarquee />
       </Section>
 
       {/* 3. Services Overview — Rich Dark Slate-Navy (#131D31) */}
       <Section bg="dark-slate" className="border-b border-white/10">
         <SectionHeading
-          label="Our Services"
+          label="Services"
           title="Lead Generation Solutions"
           description="Comprehensive services designed to fuel your sales pipeline with high-quality prospects."
           tone="dark"
@@ -558,7 +554,7 @@ export default function Home() {
                     className="w-full"
                   >
                     <Calendar className="h-4 w-4 text-accent-dark" />
-                    Schedule a Meeting
+                    Partner with Us
                   </Button>
                 </div>
 

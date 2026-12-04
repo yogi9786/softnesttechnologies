@@ -66,7 +66,7 @@ export default function Contact() {
                   <Calendar className="h-5 w-5" />
                 </div>
                 <div>
-                  <h3 className="text-base font-semibold text-dark">Schedule a Meeting</h3>
+                  <h3 className="text-base font-semibold text-dark">Partner with Us</h3>
                   <p className="mt-1 text-sm leading-relaxed text-text-secondary">
                     Book a dedicated time to review your lead generation goals.
                   </p>
@@ -78,7 +78,7 @@ export default function Contact() {
                     className="mt-4"
                   >
                     <Calendar className="h-4 w-4" />
-                    Schedule a Meeting
+                    Partner with Us
                   </Button>
                 </div>
               </div>
@@ -120,16 +120,16 @@ export default function Contact() {
         </div>
       </Section>
 
-      {/* Inline Schedule a Meeting Section — Cool Slate (#F3F6FB) */}
+      {/* Inline Partner with Us Section — Cool Slate (#F3F6FB) */}
       <Section bg="soft-blue" className="scroll-mt-24 border-t border-primary/15" id="schedule-meeting">
         <SectionHeading
-          label="Schedule a Meeting"
+          label="Partner with Us"
           title="Book a Strategy Consultation"
-          description="Prefer a live conversation? Schedule a meeting directly with our team."
+          description="Prefer a live conversation? Pick a date and time slot directly with our team."
           tone="light-blue"
         />
         <div className="mx-auto max-w-3xl">
-          <CalendlyEmbed heightClass="h-155" />
+          <CalendlyEmbed heightClass="h-175" />
         </div>
       </Section>
     </>

@@ -50,8 +50,8 @@ export default function ConnectBar({
           <button
             type="button"
             onClick={openCalendly}
-            title="Schedule a Meeting"
-            aria-label="Schedule a Meeting"
+            title="Partner with Us"
+            aria-label="Partner with Us"
             className={`${tileBase} ${blueIcon}`}
           >
             <Calendar className="h-4.5 w-4.5" />
