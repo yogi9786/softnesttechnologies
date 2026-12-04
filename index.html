@@ -2,8 +2,11 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/logo-icon.png" />
-    <link rel="apple-touch-icon" href="/logo-icon.png" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/logo-icon.png" />
+    <link rel="apple-touch-icon" sizes="192x192" href="/logo-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="index, follow" />
     <meta name="theme-color" content="#155EEF" />
@@ -25,14 +28,14 @@
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://thesoftnesttechnologies.in/" />
-    <meta property="og:image" content="https://thesoftnesttechnologies.in/logo.png" />
+    <meta property="og:image" content="https://thesoftnesttechnologies.in/logo-512.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="The Softnest Technologies – B2B Lead Generation & Technology Services" />
     <meta
       name="twitter:description"
       content="We help businesses grow with qualified B2B leads, demand generation, appointment setting, and web development."
     />
-    <meta name="twitter:image" content="https://thesoftnesttechnologies.in/logo.png" />
+    <meta name="twitter:image" content="https://thesoftnesttechnologies.in/logo-512.png" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -41,13 +44,19 @@
             "@type": "Organization",
             "name": "The Softnest Technologies",
             "url": "https://thesoftnesttechnologies.in/",
-            "logo": "https://thesoftnesttechnologies.in/logo.png",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://thesoftnesttechnologies.in/logo-512.png",
+              "width": 512,
+              "height": 512
+            },
             "email": "thesoftnesttechnologies@gmail.com",
             "description": "B2B lead generation, IT & SaaS demand generation, appointment setting, data research, and web development services."
           },
           {
             "@type": "WebSite",
             "name": "The Softnest Technologies",
+            "alternateName": "Softnest Technologies",
             "url": "https://thesoftnesttechnologies.in/"
           },
           {
