@@ -44,6 +44,8 @@ export default function Header() {
             <img
               src="/logo.png"
               alt={COMPANY.name}
+              width={40}
+              height={40}
               className="h-9 w-9 shrink-0 object-contain sm:h-10 sm:w-10"
             />
             <div className="leading-tight" aria-hidden="true">

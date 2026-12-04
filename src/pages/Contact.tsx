@@ -88,7 +88,7 @@ export default function Contact() {
               <p className="text-[11px] font-bold uppercase tracking-widest text-accent-dark">
                 Outreach Onboarding Flow
               </p>
-              <div className="mt-3 grid grid-cols-3 gap-2">
+              <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-3">
                 {[
                   { step: '01', label: 'Submit Inquiry' },
                   { step: '02', label: 'Discovery Review' },

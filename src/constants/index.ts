@@ -2,7 +2,7 @@ export const COMPANY = {
   name: 'The Softnest Technologies',
   siteUrl: 'https://thesoftnesttechnologies.in',
   email: 'thesoftnesttechnologies@gmail.com',
-  formspreeEndpoint: 'https://formspree.io/f/mqpqwvzo',
+  formspreeEndpoint: 'https://formspree.io/f/mqpbzypa',
   /**
    * Calendly Booking URL (single source of truth).
    * Replace the empty string with your actual Calendly scheduling link

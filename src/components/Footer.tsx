@@ -16,6 +16,8 @@ export default function Footer() {
                 <img
                   src="/logo-dark.png"
                   alt={COMPANY.name}
+                  width={40}
+                  height={40}
                   className="h-full w-full object-contain"
                 />
               </div>

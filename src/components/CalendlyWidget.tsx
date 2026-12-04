@@ -166,7 +166,7 @@ export function CalendlyEmbed({ heightClass = 'h-145', onAction }: CalendlyWidge
         </div>
         <div
           ref={containerRef}
-          className={`w-full min-w-80 overflow-hidden rounded-xs bg-white ${heightClass}`}
+          className={`w-full min-w-0 overflow-hidden rounded-xs bg-white ${heightClass}`}
         />
       </div>
     );
