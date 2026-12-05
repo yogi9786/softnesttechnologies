@@ -53,8 +53,9 @@ describe('The Softnest Technologies Website & Contact Form', () => {
     expect(screen.queryByText(/Platforms We Use To Generate Leads/i)).not.toBeInTheDocument();
     expect(screen.getByRole('heading', { name: /Built for Results/i })).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: /Request Qualified B2B Leads/i })).toBeInTheDocument();
-    expect(screen.getByRole('heading', { name: /Demand Generation Service/i })).toBeInTheDocument();
-    expect(screen.getByRole('heading', { name: /Web Development/i })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: /^Demand Generation Service$/i })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: /^Web Development$/i })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: /Common Questions/i })).toBeInTheDocument();
     expect(screen.queryByRole('heading', { name: /LinkedIn Prospecting/i })).not.toBeInTheDocument();
     expect(screen.queryByRole('heading', { name: /Email Marketing/i })).not.toBeInTheDocument();
 

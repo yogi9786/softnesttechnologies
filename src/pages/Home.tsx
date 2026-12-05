@@ -499,7 +499,70 @@ export default function Home() {
         </div>
       </Section>
 
-      {/* 5. Home Contact Form Section — Soft Architectural Blue Surface */}
+      {/* 5. Frequently Asked Questions — Crisp White */}
+      <Section bg="white" className="border-b border-border-light">
+        <SectionHeading
+          label="FAQ"
+          title="Common Questions"
+          description="Key details on our B2B lead verification, target industries, web development, and onboarding."
+        />
+        <div className="mx-auto grid max-w-5xl gap-5 md:grid-cols-2">
+          {[
+            {
+              num: '01',
+              q: 'How does The Softnest Technologies verify B2B leads?',
+              a: 'Every prospect record undergoes domain, email deliverability, and decision-maker role checks before delivery so your sales team works with accurate data.',
+            },
+            {
+              num: '02',
+              q: 'What industries do you serve for B2B lead generation?',
+              a: 'We specialize in IT Services, SaaS Companies, Software Development firms, Technology Startups, Digital Agencies, and custom B2B verticals.',
+            },
+            {
+              num: '03',
+              q: 'Do you provide web development alongside lead generation?',
+              a: 'Yes. We build responsive, SEO-ready business websites and web applications designed for speed and B2B conversions alongside our demand generation services.',
+            },
+            {
+              num: '04',
+              q: 'How can we start a project or book a consultation?',
+              a: 'Submit an inquiry through our contact form below or select a time slot via Partner with Us to review your target audience and campaign goals.',
+            },
+          ].map((faq, idx) => {
+            const isAccent = idx % 2 === 1;
+            return (
+              <Card
+                key={faq.q}
+                hover={false}
+                className={`flex h-full flex-col border-border-dark/70 border-t-2 ${
+                  isAccent
+                    ? 'border-t-accent shadow-[4px_4px_0px_#16A36A]'
+                    : 'border-t-primary shadow-[4px_4px_0px_#155EEF]'
+                }`}
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <span
+                    className={`inline-flex items-center gap-1.5 rounded-xs border px-2 py-0.5 text-[11px] font-bold tracking-wider ${
+                      isAccent
+                        ? 'border-accent/30 bg-accent-light text-accent-dark'
+                        : 'border-primary/25 bg-primary-light/60 text-primary-dark'
+                    }`}
+                  >
+                    <span
+                      className={`h-1.5 w-1.5 rounded-full ${isAccent ? 'bg-accent' : 'bg-primary'}`}
+                    />
+                    {faq.num}
+                  </span>
+                </div>
+                <h3 className="mt-4 text-base font-bold text-dark">{faq.q}</h3>
+                <p className="mt-2 flex-1 text-sm leading-relaxed text-text-secondary">{faq.a}</p>
+              </Card>
+            );
+          })}
+        </div>
+      </Section>
+
+      {/* 6. Home Contact Form Section — Soft Architectural Blue Surface */}
       <Section bg="soft-blue" className="scroll-mt-24 border-b border-primary/15" id="home-contact">
         <SectionHeading
           label="Start a Conversation"

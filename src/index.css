@@ -33,6 +33,7 @@
     font-family: var(--font-sans);
     color: var(--color-dark);
     background-color: var(--color-bg-white);
+    overflow-x: hidden;
     overflow-x: clip;
   }
 

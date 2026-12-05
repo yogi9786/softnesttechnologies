@@ -2,9 +2,9 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" href="/favicon.ico" sizes="any" />
-    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
     <link rel="icon" type="image/png" sizes="192x192" href="/logo-icon.png" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
+    <link rel="shortcut icon" href="/favicon.ico" />
     <link rel="apple-touch-icon" sizes="192x192" href="/logo-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -60,13 +60,61 @@
             "url": "https://thesoftnesttechnologies.in/"
           },
           {
-            "@type": "Service",
-            "serviceType": "B2B Lead Generation & Web Development",
-            "provider": {
-              "@type": "Organization",
-              "name": "The Softnest Technologies"
-            },
-            "areaServed": "Worldwide"
+            "@type": "ProfessionalService",
+            "name": "The Softnest Technologies",
+            "url": "https://thesoftnesttechnologies.in/",
+            "image": "https://thesoftnesttechnologies.in/logo-512.png",
+            "email": "thesoftnesttechnologies@gmail.com",
+            "areaServed": "Worldwide",
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "B2B Lead Generation & Web Development Services",
+              "itemListElement": [
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "B2B Lead Generation" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "IT & SaaS Lead Generation" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Demand Generation Service" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Appointment Setting" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Data Research" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Web Development" } }
+              ]
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How does The Softnest Technologies verify B2B leads?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Every prospect record undergoes domain, email deliverability, and decision-maker role checks before delivery so your sales team works with accurate data."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What industries do you serve for B2B lead generation?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "We specialize in IT Services, SaaS Companies, Software Development firms, Technology Startups, Digital Agencies, and custom B2B verticals."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do you provide web development alongside lead generation?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. We build responsive, SEO-ready business websites and web applications designed for speed and B2B conversions alongside our demand generation services."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How can we start a project or book a consultation?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Submit an inquiry through our contact form or select a time slot via Partner with Us to review your target audience and campaign goals."
+                }
+              }
+            ]
           }
         ]
       }
@@ -81,6 +129,16 @@
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <main>
+        <h1>The Softnest Technologies – B2B Lead Generation &amp; Technology Services</h1>
+        <p>
+          Accelerate your B2B growth with verified leads, IT &amp; SaaS lead generation,
+          demand generation, appointment setting, data research, and web development.
+        </p>
+        <p>Contact: thesoftnesttechnologies@gmail.com</p>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
