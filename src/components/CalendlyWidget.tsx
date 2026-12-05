@@ -384,7 +384,7 @@ export function CalendlyEmbed({ heightClass = 'h-145', onAction }: CalendlyWidge
                     setName(e.target.value);
                     if (formError) setFormError('');
                   }}
-                  className="w-full rounded-xs border border-border-dark bg-white px-3 py-2 text-sm text-dark placeholder:opacity-65 focus:outline-none focus:ring-2 focus:ring-primary/40"
+                  className="w-full rounded-xs border border-border-dark bg-white px-3 py-2 text-base text-dark placeholder:opacity-65 focus:outline-none focus:ring-2 focus:ring-primary/40 sm:text-sm"
                 />
                 <input
                   type="email"
@@ -394,14 +394,14 @@ export function CalendlyEmbed({ heightClass = 'h-145', onAction }: CalendlyWidge
                     setEmail(e.target.value);
                     if (formError) setFormError('');
                   }}
-                  className="w-full rounded-xs border border-border-dark bg-white px-3 py-2 text-sm text-dark placeholder:opacity-65 focus:outline-none focus:ring-2 focus:ring-primary/40"
+                  className="w-full rounded-xs border border-border-dark bg-white px-3 py-2 text-base text-dark placeholder:opacity-65 focus:outline-none focus:ring-2 focus:ring-primary/40 sm:text-sm"
                 />
                 <input
                   type="text"
                   placeholder="Topic or target market (optional)"
                   value={notes}
                   onChange={(e) => setNotes(e.target.value)}
-                  className="w-full rounded-xs border border-border-dark bg-white px-3 py-2 text-sm text-dark placeholder:opacity-65 focus:outline-none focus:ring-2 focus:ring-primary/40"
+                  className="w-full rounded-xs border border-border-dark bg-white px-3 py-2 text-base text-dark placeholder:opacity-65 focus:outline-none focus:ring-2 focus:ring-primary/40 sm:text-sm"
                 />
               </div>
 
